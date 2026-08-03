@@ -1,0 +1,10 @@
+Multinomial NB Results
+Accuracy : 0.9732142857142857
+F1 Score : 0.9732625242082479
+
+Bernoulli NB Results
+Accuracy : 0.8102678571428571
+F1 Score : 0.8143642793053998
+
+Comparison
+Multinomial Naive Bayes performs better.
